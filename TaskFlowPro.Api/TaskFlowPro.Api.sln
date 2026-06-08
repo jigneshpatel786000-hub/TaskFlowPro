@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlowPro.Api", "TaskFlowPro.Api.csproj", "{AC24E7A9-EC8D-C7DD-0F1F-F13733ED7880}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC24E7A9-EC8D-C7DD-0F1F-F13733ED7880}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC24E7A9-EC8D-C7DD-0F1F-F13733ED7880}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC24E7A9-EC8D-C7DD-0F1F-F13733ED7880}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC24E7A9-EC8D-C7DD-0F1F-F13733ED7880}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1FBEA048-C963-4B16-8CCA-599D692F80B7}
+	EndGlobalSection
+EndGlobal
