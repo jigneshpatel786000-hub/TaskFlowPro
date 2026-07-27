@@ -2,14 +2,12 @@ export interface User {
   id: number
   fullName: string
   email: string
-  role: string
 }
 
 export interface AuthResponse {
   token: string
   fullName: string
   email: string
-  role: string
   id: number
 }
 

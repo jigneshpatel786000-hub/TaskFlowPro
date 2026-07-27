@@ -7,7 +7,7 @@ import { authService } from '../services/authService'
 import Input from '../components/ui/Input'
 import Button from '../components/ui/Button'
 import type { AxiosError } from 'axios'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 const loginSchema = z.object({
   email: z.string().email('Please enter a valid email'),
@@ -19,6 +19,7 @@ type LoginFormData = z.infer<typeof loginSchema>
 const LoginPage = (): React.JSX.Element => {
   const { login } = useAuth()
   const [apiError, setApiError] = useState<string>('')
+  const navigate = useNavigate()
 
   const {
     register,
@@ -37,11 +38,9 @@ const LoginPage = (): React.JSX.Element => {
           id: response.id,
           fullName: response.fullName,
           email: response.email,
-          role: response.role,
         },
         response.token
       )
-      // Redirect handled in next step via React Router
       navigate('/dashboard')
     } catch (err) {
       const error = err as AxiosError<{ message: string }>
@@ -50,9 +49,6 @@ const LoginPage = (): React.JSX.Element => {
       )
     }
   }
-
-  const navigate = useNavigate()
-  navigate('/dashboard')
 
   return (
     <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
@@ -100,6 +96,12 @@ const LoginPage = (): React.JSX.Element => {
             Sign In
           </Button>
 
+          <div className="text-center text-sm text-gray-500 mt-4">
+            Don’t have an account?{' '}
+            <Link to="/register" className="text-blue-600 hover:text-blue-700">
+              Register
+            </Link>
+          </div>
         </form>
       </div>
     </div>
